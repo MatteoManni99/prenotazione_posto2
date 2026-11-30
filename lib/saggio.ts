@@ -17,7 +17,7 @@ export const SAGGIO = {
  * Apertura delle prenotazioni (ora italiana: +01:00 d'inverno, +02:00 d'estate).
  * Prima di questo istante la mappa è bloccata e viene mostrato un countdown.
  */
-export const APERTURA_PRENOTAZIONI = '2026-12-01T13:30:00+01:00'
+export const APERTURA_PRENOTAZIONI = '2026-11-30T20:36:00+01:00'
 
 /** Sedi di danza selezionabili nel modulo di prenotazione */
 export const SEDI = ['Pavarolo', 'Marentino', 'Villanova', 'Castelnuovo']
