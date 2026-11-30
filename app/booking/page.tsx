@@ -319,10 +319,10 @@ export default function BookingPage() {
             {rowSeats.map(seat => {
               const isSelected = !!selected.find(s => s.id === seat.id)
               let cls = 'w-8 h-8 sm:w-7 sm:h-7 rounded text-xs font-bold transition-all duration-150 flex items-center justify-center cursor-pointer select-none '
-              if (seat.booked) {
-                cls += 'bg-rose-700 text-rose-300 cursor-not-allowed opacity-70'
-              } else if (!isOpen) {
+              if (!isOpen) {
                 cls += 'bg-zinc-700 text-zinc-400 cursor-not-allowed'
+              } else if (seat.booked) {
+                cls += 'bg-rose-700 text-rose-300 cursor-not-allowed opacity-70'
               } else if (isSelected) {
                 cls += 'bg-amber-400 text-zinc-900 shadow-lg scale-110 ring-2 ring-amber-200'
               } else {
